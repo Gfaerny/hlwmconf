@@ -223,20 +223,21 @@ hc attr theme.title_font 'xft:Noto Sans:size=10'
 # Keybind for changing keyboard leyout language -> I use Farsi and English
 setxkbmap -layout us,ir -option grp:win_space_toggle &
 
-# Open kitty
-kitty &
-
+# Application I run after X11 and hlwm comes up
+# Kitty
+    kitty &
+# Copyq clipboard
+    copyq &
+# Network manager tray
+    nm-tray&
 # Launch Activity watch
-/home/gfaerny/Downloads/squashfs-root/AppRun &
-
+    /home/gfaerny/Downloads/squashfs-root/AppRun &
 # Set wallpaper 
- hsetroot -solid "#37EC56" & 
-
+    hsetroot -solid "#37EC56" & 
 # Launch Picom 
-( sleep 0.3 && picom --config ~/.config/picom.conf ) &
+    ( sleep 0.3 && picom --config ~/.config/picom.conf ) &
 
 # Mounting My HDD disk Partition
 sudo mount -U 2B988D4F2871F1A0 /mnt/A1 &
                             
 sudo mount -U 522EB9EB230CBEC6 /mnt/A2 
-
